@@ -1,3 +1,4 @@
+package TP_POO.tp02;
 public class UseDice {
     public static void main(String[] args) {
         Dice d6 = new Dice(6);

@@ -1,3 +1,4 @@
+package TP_POO.tp02;
 public class DicePlayer {
     private String name;
     private int nbDiceRolls;

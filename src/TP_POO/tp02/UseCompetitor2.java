@@ -1,3 +1,4 @@
+package TP_POO.tp02;
 public class UseCompetitor2 {
 	public static void main(String[] args) {
 		Competitor alice = new Competitor(1, 45, 15, 20);

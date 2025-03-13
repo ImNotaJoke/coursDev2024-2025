@@ -1,3 +1,5 @@
+package TP_POO.tp02;
+
 public class Competitor {
     private String numberSign;
     private int time;

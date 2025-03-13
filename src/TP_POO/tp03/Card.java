@@ -1,3 +1,5 @@
+package TP_POO.tp03;
+
 public class Card {
     private Color color;
     private Rank rank;

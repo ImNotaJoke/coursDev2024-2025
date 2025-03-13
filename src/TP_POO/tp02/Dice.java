@@ -1,3 +1,4 @@
+package TP_POO.tp02;
 import java.util.Random;
 
 public class Dice {

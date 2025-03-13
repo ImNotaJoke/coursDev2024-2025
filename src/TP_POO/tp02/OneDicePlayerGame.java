@@ -1,3 +1,4 @@
+package TP_POO.tp02;
 public class OneDicePlayerGame {
     public static void main(String[] args) {
         DicePlayer player = new DicePlayer("John");
