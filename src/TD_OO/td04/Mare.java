@@ -1,21 +1,30 @@
 package TD_OO.td04;
-import java.util.ArrayList;
 
+import java.util.Arrays;
+
+// Q2.1
 public class Mare {
-    private final int MAX;
-    public ArrayList<Descendant> children;
+    private static final int MAX = 5;
+    public Descendant[] children;
 
-    public Mare(Descendant offSpring){
-        this.MAX = 5;
-        this.children = new ArrayList<Descendant>();
-        this.children.add(offSpring);
+    public Mare() {
+        this.children = new Descendant[MAX];
     }
 
-    public boolean addDescendant(Descendant offSpring){
-        if(this.children.size() < this.MAX){
-            this.children.add(offSpring);
-            return true;
+    public boolean addDescendant(Descendant offspring) {
+        for (int i = 0; i < MAX; i++) {
+            if (this.children[i] == null) {
+                this.children[i] = offspring;
+                return true;
+            }
         }
         return false;
+    }
+
+    @Override
+    public String toString() {
+        return "Mare{" +
+                "children=" + Arrays.toString(children) +
+                '}';
     }
 }
