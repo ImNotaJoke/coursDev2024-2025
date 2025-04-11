@@ -15,20 +15,5 @@ public class Descendant {
     }
 
     boolean displaying = false;
-    @Override
-    public String toString() {
-        String result;
-        if (displaying) {
-            result = ID;
-        } else {
-            displaying = true;
-            result = "Descendant{" +
-                    "ID=" + ID +
-                    ", asMother=" + asMother +
-                    ", asFather=" + asFather +
-                    '}';
-            displaying = false;
-        }
-        return result;
-    }
+    
 }

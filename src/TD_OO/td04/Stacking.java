@@ -14,14 +14,15 @@ public class Stacking {
         this(aSize, new ArrayList<Book>());
     }
     public boolean isFull() {
+        return false;
 
     }
-    public boolean isEmpty() {}
+   /*  public boolean isEmpty() {}
     public int size() {}
     public Book top() {}
     public void add(Book b) {}
     public Book remove() {}
     public String toString() {}
-    public int getTotalWeight() {}
+    public int getTotalWeight() {}*/
 }
 
