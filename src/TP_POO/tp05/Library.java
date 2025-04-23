@@ -5,6 +5,9 @@ import java.util.ArrayList;
 public class Library {
     private ArrayList<Book> catalog;
 
+    public Library() {
+        catalog = new ArrayList<Book>();
+    }
     public Book getBook(String code){
         for(int i = 0; i < catalog.size(); i++){
             if(catalog.get(i).getCode().equals(code)){
@@ -41,9 +44,40 @@ public class Library {
         return false;
     }
 
-    @Override
-    public String toString() {
-        return "Library [catalog=" + catalog + "]";
+    public String toString(){
+        String rez = "";
+        for(int i = 0; i < catalog.size(); i++){
+            rez += catalog.get(i).toString() + ", ";
+        }
+        return rez;
+    }
+    
+    String borrowings(){
+        String rez = "";
+        for(int i = 0; i < catalog.size(); i++){
+            if(!catalog.get(i).isAvailable()){
+                rez += catalog.get(i).toString() + ", ";
+            }
+        }
+        return rez;
+    }
+
+    Boolean borrow(String code, int borrower){
+        for(int i = 0; i < catalog.size(); i++){
+            if(catalog.get(i).getCode().equals(code) && catalog.get(i).isAvailable()){
+                return catalog.get(i).borrow(borrower);
+            }
+        }
+        return false;
+    }
+
+    Boolean giveBack(String code, int borrower){
+        for(int i = 0; i < catalog.size(); i++){
+            if(catalog.get(i).getCode().equals(code) && !catalog.get(i).isAvailable()){
+                return catalog.get(i).giveBack();
+            }
+        }
+        return false;
     }
     
     

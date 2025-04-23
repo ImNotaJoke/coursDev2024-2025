@@ -6,6 +6,9 @@ public class Book{
     private String author;
     private int publicationYear;
 
+    //Q4
+    private int borrower = 0; // 0 means not borrowed
+
     public Book(String code, String title, String author, int publicationYear) {
         this.code = code;
         this.title = title;
@@ -45,6 +48,32 @@ public class Book{
         this.publicationYear = publicationYear;
     }
 
-    
+    @Override
+    public String toString() {
+        return "Book [code=" + code + ", title=" + title + ", author=" + author + ", publicationYear=" + publicationYear
+                + "]";
+    }
+
+    public boolean borrow(int borrower){
+        if(this.borrower == 0){
+            this.borrower = borrower;
+            return true;
+        }else{
+            return false;
+        }
+    }
+
+    public boolean giveBack(){
+        if(this.borrower != 0){
+            this.borrower = 0;
+            return true;
+        }else{
+            return false;
+        }
+    }
+
+    public boolean isAvailable(){
+        return this.borrower == 0;
+    }
     
 }
