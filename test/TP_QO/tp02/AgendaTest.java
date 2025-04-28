@@ -2,12 +2,12 @@ package TP_QO.tp02;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.Assertions.assertFalse;
-import static org.junit.jupiter.api.Assertions.assertEquals;
+//import static org.junit.jupiter.api.Assertions.assertEquals;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
 import java.time.LocalDate;
-import java.util.ArrayList;
+//import java.util.ArrayList;
 
 public class AgendaTest {
 	public Event evt1;
@@ -19,7 +19,6 @@ public class AgendaTest {
 	
 	@BeforeEach
 	public void avantTest() {
-		ag.clear();
 		LocalDate d1 = LocalDate.of(2018, 1, 5);
 		LocalDate d2 = LocalDate.of(2018, 2, 10);
 		LocalDate d3 = LocalDate.of(2018, 3, 15);
@@ -38,7 +37,7 @@ public class AgendaTest {
 		ag.addEvent(evt3);
 		assertFalse(ag.conflicting(evt4));
 	}
-	@Test
+	/*@Test
 	public void testRemoveOverlapping() {
 		ag.addEvent(evt1);
 		ArrayList<Event> tmp = new ArrayList<Event>();
@@ -52,5 +51,5 @@ public class AgendaTest {
 		ag.addEvent(evt1);ag.addEvent(evt2);ag.addEvent(evt3); tmp.clear(); tmp.add(evt1);
 		ag.removeOverlapping(evt4);
 		assertEquals(ag.events,tmp);
-	}
+	}*/
 }

@@ -19,10 +19,6 @@ class Student {
         this(new Person(forename, name), grades);
     }
 
-    private Student(String forename, String name, double grade) {
-        this(new Person(forename, name), new double[]{grade});
-    }
-
     public double getAverage() {
         if (grades.isEmpty()) return 0;
         return grades.stream().mapToDouble(Double::doubleValue).average().orElse(0);

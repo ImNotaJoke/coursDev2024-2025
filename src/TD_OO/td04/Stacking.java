@@ -1,9 +1,9 @@
 package TD_OO.td04;
 
-import java.util.ArrayList;
+//import java.util.ArrayList;
 
 public class Stacking {
-    private final int MAX;
+    /*private final int MAX;
     private ArrayList<Book> myStacking;
 
     public Stacking(int aSize, ArrayList<Book> books) {
@@ -17,6 +17,8 @@ public class Stacking {
         return false;
 
     }
+    */
+
    /*  public boolean isEmpty() {}
     public int size() {}
     public Book top() {}

@@ -2,7 +2,7 @@ package TD_OO.td04;
 
 // Q2.3
 public class Descendant {
-    private static int nb = 0;
+    /*private static int nb = 0;
     private final int ID;
     private Mare asMother;
     private Stallion asFather;
@@ -15,5 +15,5 @@ public class Descendant {
     }
 
     boolean displaying = false;
-    
+     */
 }
