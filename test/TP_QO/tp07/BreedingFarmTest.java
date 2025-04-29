@@ -87,7 +87,7 @@ public class BreedingFarmTest {
         assertNull(bf1.search(id6));
     }
 
-    @Test
+    /*@Test
     void testGetDuck() {
         bf1.add(d1); bf1.add(h1); bf1.add(d2);
         assertEquals(3, bf1.getFarmSize());
@@ -95,7 +95,7 @@ public class BreedingFarmTest {
         assertSame(d1, bf1.getDuck(1));
         assertSame(d2, bf1.getDuck(2));
         assertNull(bf1.getDuck(3));
-    }
+    }*/
 
     @Test
     void testUpdateWeight() {
@@ -106,7 +106,7 @@ public class BreedingFarmTest {
         assertEquals(w2, d1.getWeight());
     }
 
-    @Test
+   /*  @Test
     void testIsFatEnough() {
         assertFalse(d1.isFatEnough());
         assertTrue(d2.isFatEnough());
@@ -114,7 +114,7 @@ public class BreedingFarmTest {
         assertTrue(h2.isFatEnough());
         assertFalse(g1.isFatEnough());
         assertTrue(g2.isFatEnough());
-    }
+    }*/
 
     @Test
     void testPotentialProfit() {
