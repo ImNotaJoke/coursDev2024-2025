@@ -1,9 +1,11 @@
-package tpOO.tp07;
+package TP_QO.tp07;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+
+import TP_POO.tp07.Duck;
 
 public class DuckTest {
     public int id1, id2, id3;
@@ -17,7 +19,7 @@ public class DuckTest {
         d1 = new Duck(id1, w1);
         d2 = new Duck(id2, w2);
         d3 = new Duck(id3, w3);
-    }
+    } 
 
     @Test
     void testGetIdentity() {
@@ -49,8 +51,8 @@ public class DuckTest {
 
     @Test
     void testGetPrice() {
-        assertEquals(w1*d1.getPriceKg(), d1.getPrice());
-        assertEquals(w2*d2.getPriceKg(), d2.getPrice());
-        assertEquals(w3*d3.getPriceKg(), d3.getPrice());
+        assertEquals(w1*Duck.getPriceKg(), d1.getPrice());
+        assertEquals(w2*Duck.getPriceKg(), d2.getPrice());
+        assertEquals(w3*Duck.getPriceKg(), d3.getPrice());
     }
 }

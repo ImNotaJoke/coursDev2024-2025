@@ -1,4 +1,4 @@
-package tpOO.tp07;
+package TP_QO.tp07;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
@@ -11,6 +11,12 @@ import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+
+import TP_POO.tp07.BreedingFarm;
+import TP_POO.tp07.Duck;
+import TP_POO.tp07.Goose;
+import TP_POO.tp07.Hen;
+import TP_POO.tp07.Poultry;
 
 public class BreedingFarmTest {
     int id1, id2, id3, id4, id5, id6, size1;

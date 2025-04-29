@@ -1,9 +1,11 @@
-package tpOO.tp07;
+package TP_QO.tp07;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+
+import TP_POO.tp07.Goose;
 
 public class GooseTest {
     public int id1, id2, id3;
